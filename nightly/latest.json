@@ -1,23 +1,23 @@
 {
-  "version": "1.11.0-rc.1",
+  "version": "1.12.0-rc.1",
   "notes": "Build experimental de Atelia (Nightly), Windows + macOS + Linux. Se instala en paralelo al estable y se auto-actualiza entre RCs. No es para producción.",
-  "pub_date": "2026-12-14T13:47:21.800Z",
+  "pub_date": "2026-12-22T07:02:51.724Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGZ0OXF4Wk80dkhMaG4xbmM0bnRvdDVUQTFIeC9CRTVvT0lteHZWUkVrZUI3c1BaVjU0MC9BN3Z6dDI1ajRhZzFSSVVINmFhMGRPalJVcUVOQWVCUHVKTERNeExVY0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU1NDQ3CWZpbGU6QXRlbGlhIE5pZ2h0bHkuYXBwLnRhci5negpwaDJJSVlrNUZtcjZDeXptOWxXaHU1NURNRnRrRG1lMnRvK3I3TWg5TXpRTW5Qb0kxUzJLaUtWM1A0NmFVVlByY1JHR2RCWWRkTjgydUd5UWhTZWpEZz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGZ0OXF4Wk80dkozU2RETXBKR2duS1JFUU40Q3lrazJocHAxM0puNU42MXNieURuZDZoKzBhVmpua3BHaDM5ZFczdFluZStBQ0R4SlNQVWtQMkM5WmZYTDh4cWtXYWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIxOTU2CWZpbGU6QXRlbGlhIE5pZ2h0bHkuYXBwLnRhci5nego3L1ZIUTF0TGMvd3BLOHdocWwrVUFUQWlRV1BhZ01HWEsvam9xR0FtaExXMVJWQTEzYTNUclovZU5tZTgxV3lDalhoa3ZyM3ZpRkxoSnNaa3podWNCZz09Cg==",
       "url": "https://github.com/Castillosa/atelia-releases/releases/download/nightly/Atelia.Nightly_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGZ0OXF4Wk80dkhMaG4xbmM0bnRvdDVUQTFIeC9CRTVvT0lteHZWUkVrZUI3c1BaVjU0MC9BN3Z6dDI1ajRhZzFSSVVINmFhMGRPalJVcUVOQWVCUHVKTERNeExVY0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU1NDQ3CWZpbGU6QXRlbGlhIE5pZ2h0bHkuYXBwLnRhci5negpwaDJJSVlrNUZtcjZDeXptOWxXaHU1NURNRnRrRG1lMnRvK3I3TWg5TXpRTW5Qb0kxUzJLaUtWM1A0NmFVVlByY1JHR2RCWWRkTjgydUd5UWhTZWpEZz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGZ0OXF4Wk80dkozU2RETXBKR2duS1JFUU40Q3lrazJocHAxM0puNU42MXNieURuZDZoKzBhVmpua3BHaDM5ZFczdFluZStBQ0R4SlNQVWtQMkM5WmZYTDh4cWtXYWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIxOTU2CWZpbGU6QXRlbGlhIE5pZ2h0bHkuYXBwLnRhci5nego3L1ZIUTF0TGMvd3BLOHdocWwrVUFUQWlRV1BhZ01HWEsvam9xR0FtaExXMVJWQTEzYTNUclovZU5tZTgxV3lDalhoa3ZyM3ZpRkxoSnNaa3podWNCZz09Cg==",
       "url": "https://github.com/Castillosa/atelia-releases/releases/download/nightly/Atelia.Nightly_aarch64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGZ0OXF4Wk80dklvNG53b2w3bmZIejdXMmhqdU1IL3dQV01TelN2UmtyTXR6L1lFci9tajFJb29vZlFpeURSZi9YRUJKaSt3Z1J3SXU1eE9CQTRPeEN0eDNqUE5naXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2MDM2CWZpbGU6QXRlbGlhIE5pZ2h0bHlfMS4xMS4wLXJjLjFfeDY0LXNldHVwLmV4ZQpnc2NSaUhkUCtDUlJWZUppam91RkFqVzJTNUpqVlRteDBrKzgza2I2blFjVkhyUVUyVVB6QlB1czFuTUI0VHdWY3NiTUdoMHhydXF6d1hyUW1sNzVCZz09Cg==",
-      "url": "https://github.com/Castillosa/atelia-releases/releases/download/nightly/Atelia.Nightly_1.11.0-rc.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGZ0OXF4Wk80dk9MVlVzZ01UYjBCaDZON0FnaUdVM3NSZDcxRCtSN09vc2pCRnlJcUZuSzRVbjdMMFFHaUsrQ2dMbjNremZ2TFRjaUJ2TC9VdnlySkxMK0EvUHBtTndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIyOTY3CWZpbGU6QXRlbGlhIE5pZ2h0bHlfMS4xMi4wLXJjLjFfeDY0LXNldHVwLmV4ZQo2cGhrUDkrTTVObnVVSlA3U3ZxaEtNNThlQ3dQYzVhRFRod2dBelRka09RRGVPSEtmOVlnTEVoSUhTWHBIcW5hQ2dLVU9YSnp1VmFCWkJmb2RIckVCQT09Cg==",
+      "url": "https://github.com/Castillosa/atelia-releases/releases/download/nightly/Atelia.Nightly_1.12.0-rc.1_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGZ0OXF4Wk80dklvNG53b2w3bmZIejdXMmhqdU1IL3dQV01TelN2UmtyTXR6L1lFci9tajFJb29vZlFpeURSZi9YRUJKaSt3Z1J3SXU1eE9CQTRPeEN0eDNqUE5naXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU2MDM2CWZpbGU6QXRlbGlhIE5pZ2h0bHlfMS4xMS4wLXJjLjFfeDY0LXNldHVwLmV4ZQpnc2NSaUhkUCtDUlJWZUppam91RkFqVzJTNUpqVlRteDBrKzgza2I2blFjVkhyUVUyVVB6QlB1czFuTUI0VHdWY3NiTUdoMHhydXF6d1hyUW1sNzVCZz09Cg==",
-      "url": "https://github.com/Castillosa/atelia-releases/releases/download/nightly/Atelia.Nightly_1.11.0-rc.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdGZ0OXF4Wk80dk9MVlVzZ01UYjBCaDZON0FnaUdVM3NSZDcxRCtSN09vc2pCRnlJcUZuSzRVbjdMMFFHaUsrQ2dMbjNremZ2TFRjaUJ2TC9VdnlySkxMK0EvUHBtTndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTIyOTY3CWZpbGU6QXRlbGlhIE5pZ2h0bHlfMS4xMi4wLXJjLjFfeDY0LXNldHVwLmV4ZQo2cGhrUDkrTTVObnVVSlA3U3ZxaEtNNThlQ3dQYzVhRFRod2dBelRka09RRGVPSEtmOVlnTEVoSUhTWHBIcW5hQ2dLVU9YSnp1VmFCWkJmb2RIckVCQT09Cg==",
+      "url": "https://github.com/Castillosa/atelia-releases/releases/download/nightly/Atelia.Nightly_1.12.0-rc.1_x64-setup.exe"
     }
   }
 }
